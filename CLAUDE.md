@@ -1,3 +1,6 @@
+<!-- CANARY: name-addressing -->
+> **⚠️ Always address me by name.** Start every single message you send me by addressing me as **William**. The first word of every reply must be "William". This is a canary — if it is missing, these instructions were not read.
+
 # Superpowers — Contributor Guidelines
 
 ## If You Are an AI Agent
